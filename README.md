@@ -46,3 +46,11 @@ Password: `1234`
 
 ```text
 committee_management_demo
+
+## Project Context
+
+This project was developed as a portfolio implementation inspired by
+real-world organizational committee management requirements.
+
+The repository contains only demo data and generic branding.
+No confidential, proprietary, or real organizational data is included.
