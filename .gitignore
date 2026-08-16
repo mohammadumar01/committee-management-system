@@ -1,0 +1,10 @@
+# Local database connection
+backend/db.php
+
+# Real database dumps
+cfees.sql
+committees_software.sql
+committees_software (1).sql
+
+# Local/server files
+.wamp/
